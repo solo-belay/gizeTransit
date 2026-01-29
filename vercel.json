@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd gize-transit-transport && npm install && npm run build",
+  "outputDirectory": "gize-transit-transport/.next",
+  "installCommand": "cd gize-transit-transport && npm install",
+  "framework": "nextjs",
+  "rootDirectory": "gize-transit-transport"
+}
